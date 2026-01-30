@@ -8,17 +8,16 @@ class basePage {
         await this.page.goto(`${this.URL}${path}`);
     }
 
-    // Updated to handle locators directly
     async click(locator) {
         await locator.click();
     }
 
-    async isVisible(selector) {
-        return await this.page.isVisible(selector);
+    async isVisible(locator) {
+        return await locator.isVisible();
     }
 
-    async type(selector, text) {
-        await this.page.fill(selector, text);
+    async type(locator, text) {
+        await locator.fill(text);
     }
 }
 
