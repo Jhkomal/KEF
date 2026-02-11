@@ -19,6 +19,10 @@ class basePage {
     async type(locator, text) {
         await locator.fill(text);
     }
+
+    async select(locator, value) {
+        await locator.selectOption(value);
+    }
 }
 
 export default basePage;
